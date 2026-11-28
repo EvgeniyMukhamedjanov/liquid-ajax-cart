@@ -22,7 +22,7 @@
           {% capture img_id %}CollectionImage-{{ collection_image.id }}--{{ collection_width }}{% endcapture %}
           {% capture img_wrapper_id %}CollectionImageWrapper-{{ collection_image.id }}--{{ collection_width }}{% endcapture %}
           {%- assign img_url = collection_image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
-          {% include 'image-style' with image: collection_image, width: collection_width, height: 600, wrapper_id: img_wrapper_id, img_id: img_id %}
+          {% include 'image-style', image: collection_image, width: collection_width, height: 600, wrapper_id: img_wrapper_id, img_id: img_id %}
 
           <div id="{{ img_wrapper_id }}" class="collection__grid-image-wrapper supports-js">
             <div style="padding-top:{{ 1 | divided_by: collection_image.aspect_ratio | times: 100}}%;">

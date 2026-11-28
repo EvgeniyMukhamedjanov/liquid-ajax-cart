@@ -45,7 +45,7 @@
               {% capture wrapper_id %}ArticleImageWrapper-{{ section.id }}--{{ article.image.id }}{% endcapture %}
               {%- assign img_url = article.image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
               {%- assign image_alt = article.title | escape -%}
-              {% include 'image-style' with image: article.image, width: article_width, height: 480, wrapper_id: wrapper_id, img_id: img_id %}
+              {% include 'image-style', image: article.image, width: article_width, height: 480, wrapper_id: wrapper_id, img_id: img_id %}
               <p>
                 <div id="{{ wrapper_id }}" class="article__image-wrapper supports-js">
                   <div style="padding-top:{{ 1 | divided_by: article.image.aspect_ratio | times: 100}}%;">

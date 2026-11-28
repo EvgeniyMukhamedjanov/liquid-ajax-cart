@@ -36,14 +36,14 @@
       {% for collection in list_collections %}
         {% assign featured = collection.handle %}
         <div class="grid__item {{collection_item_width}} text-center">
-          {% include 'collection-grid-item' with collection_width: collection_width %}
+          {% include 'collection-grid-item', collection_width: collection_width %}
         </div>
       {% endfor %}
     {% else %}
       {% for collection in list_collections reversed %}
         {% assign featured = collection.handle %}
         <div class="grid__item {{collection_item_width}} text-center">
-          {% include 'collection-grid-item' with collection_width: collection_width %}
+          {% include 'collection-grid-item', collection_width: collection_width %}
         </div>
       {% endfor %}
     {% endif %}
@@ -51,7 +51,7 @@
     {% for block in section.blocks %}
       {% assign featured = collections[block.settings.collection].handle %}
       <div class="grid__item {{collection_item_width}} text-center">
-        {% include 'collection-grid-item' with collection_width: collection_width %}
+        {% include 'collection-grid-item', collection_width: collection_width %}
       </div>
     {% endfor %}
   {% endif %}
