@@ -180,6 +180,34 @@ links:
       brand: true
       url: https://github.com/EvgeniyMukhamedjanov/liquid-ajax-cart
   portfolio:
+    - title: HOMAGE
+      url: https://www.homage.com/
+      image: homage.jpg
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Woodwrights
+      url: https://woodwrights.co.nz/
+      image: woodwrights.jpg
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Flattered
+      url: https://flattered.com/
+      image: flattered.jpg
+      selector: .geo-redirect-popup__close
+      meta: Made by <a href="https://bambooagile.eu/" target="_blank">Bamboo Agile</a>
+    - title: Cherokee Uniforms
+      url: https://cherokeeuniforms.com/
+      image: cherokeeuniforms.jpg
+      selector: pierce/button.allow.primary
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Muse Boutique
+      url: https://www.museboutique.co.nz/
+      image: museboutique.jpg
+      selector: .klaviyo-close-form
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Sage + Sound
+      url: https://www.sage-sound.com/
+      image: sagesound.jpg
+      selector: pierce/button.allow.primary
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
     - title: Lucas Bauer Jewellery
       url: https://lucasbauerjewellery.com/
       image: lucasbauerjewellery.jpg
