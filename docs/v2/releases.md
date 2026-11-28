@@ -10,6 +10,23 @@ Liquid Ajax Cart is also available as an npm package [![npm](https://img.shields
 
 <ul class="steps-list">
 <li class="steps-list__step steps-list__step--feat">
+<div class="steps-list__badge-list"><span class="steps-list__badge">2026, Nov 29</span></div>
+<div class="steps-list__title steps-list__title--hero">v2.2.1</div>
+<div class="steps-list__content" markdown="1">
+Fixed uncaught errors when a cart request fails:
+
+* the sections listener no longer throws when a request ends without a response: aborted via <code>signal</code>, cancelled via <code>info.cancel</code>, or a failed fetch;
+* a non-JSON response (for example, an HTML error page from Shopify or a proxy) is now treated as an error response (<code>responseData.ok</code> is <code>false</code>, <code>responseData.body</code> is empty) instead of a fetch failure, so the request error message is shown and the cart is re-synced;
+* the <code>data-ajax-cart-quantity-input</code> and <code>data-ajax-cart-property-input</code> controls no longer throw on <code>keydown</code> and <code>change</code> events whose target isn't an element.
+
+Based on the "<a href="https://github.com/EvgeniyMukhamedjanov/liquid-ajax-cart/issues/119">Uncaught errors when a cart request fails</a>" GitHub issue.
+Thank you <a href="https://github.com/leo-cheron">Léo</a> for the Pull Request <a href="https://github.com/EvgeniyMukhamedjanov/liquid-ajax-cart/pull/120">"Fix: guard null responseData in the sections listener"</a>.
+
+<a href="/v2/releases/liquid-ajax-cart-v2.2.1.js" download class="steps-list__cta">Download</a>
+</div>
+</li>
+
+<li class="steps-list__step">
 <div class="steps-list__badge-list"><span class="steps-list__badge">2025, Sep 25</span></div>
 <div class="steps-list__title steps-list__title--hero">v2.2.0</div>
 <div class="steps-list__content" markdown="1">

@@ -13,10 +13,13 @@ const DATA_ATTR_QUANTITY_INPUT = `${DATA_ATTR_PREFIX}-quantity-input`;
 
 function initEventListeners() {
   document.addEventListener('change', function (e) {
-    changeHandler((e.target as Element), e);
+    if (!(e.target instanceof Element)) return;
+    changeHandler(e.target, e);
   }, false);
 
   document.addEventListener("keydown", function (e) {
+    if (!(e.target instanceof Element)) return;
+
     if (e.key === "Enter") {
       changeHandler((e.target as Element), e);
     }

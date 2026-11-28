@@ -73,6 +73,9 @@ The `responseData` is `null` if:
 * the request was cancelled by the `info.cancel` property;
 * the request failed and the response wasn't received, for example because of internet connection; in this case you will find the `fetchError` property.
 
+If the response was received but its body isn't JSON (for example, an HTML error page from Shopify or a proxy),
+the `responseData.ok` is `false` and the `responseData.body` is an empty object, regardless of the response status.
+
 ### `extraResponseData`
 Sometimes Liquid Ajax Cart performs an additional Shopify `POST /cart/update.js` request and puts the response to the `extraResponseData` property. 
 The additional request happens if:

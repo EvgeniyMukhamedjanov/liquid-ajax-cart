@@ -220,14 +220,7 @@ function cartRequest(requestType: string, body: RequestBodyType, options: CartRe
   fetch(
     endpoint,
     fetchPayload
-  ).then(async response => {
-    const responseBody = await response.json();
-    return {
-      ok: response.ok,
-      status: response.status,
-      body: responseBody
-    };
-  }).then(async data => {
+  ).then(parseResponse).then(async data => {
 
     requestState.responseData = data;
 
@@ -300,6 +293,29 @@ function cartRequestFinally(
   finalCallback();
 }
 
+// A non-JSON body (e.g. an HTML error page from Shopify or a proxy) is treated as an error response
+// rather than a fetch failure, so the regular error path (requestErrorText, extraRequestOnError) handles it.
+// Other errors (abort, network failure while reading the body) are rethrown.
+async function parseResponse(response: Response): Promise<{ ok: boolean, status: number, body: JSONObjectType }> {
+  try {
+    return {
+      ok: response.ok,
+      status: response.status,
+      body: await response.json()
+    };
+  } catch (error) {
+    // Checked by name: Safari rejects response.json() with a DOMException named "SyntaxError"
+    if (error?.name === 'SyntaxError') {
+      return {
+        ok: false,
+        status: response.status,
+        body: {}
+      };
+    }
+    throw error;
+  }
+}
+
 function extraRequest(sections: string[] = [], signal?: AbortSignal): Promise<{ ok: boolean, status: number, body: JSONObjectType }> {
   const requestBody: JSONObjectType = {
     updates: {}
@@ -315,12 +331,7 @@ function extraRequest(sections: string[] = [], signal?: AbortSignal): Promise<{ 
     },
     body: JSON.stringify(requestBody),
     signal
-  }).then(response => response.json().then(responseBody => {
-    const data = {
-      ok: response.ok,
-      status: response.status,
-      body: responseBody
-    };
+  }).then(response => parseResponse(response).then(data => {
     if (sections.length < 6) {
       return data;
     }
@@ -330,7 +341,7 @@ function extraRequest(sections: string[] = [], signal?: AbortSignal): Promise<{ 
         if (!('sections' in data.body)) {
           data.body.sections = {};
         }
-        data.body.sections = {...data.body.sections, ...addData.body.sections}
+        data.body.sections = {...(data.body.sections as JSONObjectType), ...addData.body.sections}
       }
       return data;
     })

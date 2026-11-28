@@ -87,11 +87,13 @@ function getInputData(element: Element): InputDataType {
 function initEventListeners() {
 
   document.addEventListener('change', function (e) {
-    changeHandler((e.target as HTMLElement), e);
+    if (!(e.target instanceof Element)) return;
+    changeHandler(e.target, e);
   }, false);
 
   document.addEventListener("keydown", function (e) {
-    const element = e.target as HTMLElement;
+    if (!(e.target instanceof Element)) return;
+    const element = e.target;
     if (e.key === "Enter") {
       if (!(element instanceof HTMLTextAreaElement) || e.ctrlKey) {
         changeHandler(element, e);
