@@ -321,10 +321,6 @@ h_min: 2
           you'll find the <code>window.liquidAjaxCart</code> object
           in the browser console.
         </p>
-        <p>
-          See the <a href="/v2/sites-using-liquid-ajax-cart/">list of {{ site.data.sites_using_lac.size }} stores</a>
-          using Liquid Ajax Cart.
-        </p>
       </div>
       <div></div>
     </div>
@@ -363,6 +359,23 @@ h_min: 2
           </div>
         {% endif %}
       {% endfor %}
+
+      <div class="showcases__item-wrapper">
+        <div class="showcases__item">
+          <div class="showcases__item-image-placeholder showcases__item-image-placeholder--fake">
+            <div class="showcases__submit">
+              <div>
+                <span>{{ site.data.sites_using_lac.size }} stores</span>
+                <br/>
+                <span>use Liquid Ajax Cart</span>
+              </div>
+            </div>
+          </div>
+          <div class="showcases__item-copy">
+            <a href="/v2/sites-using-liquid-ajax-cart/" class="showcases__item-title">All sites</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 

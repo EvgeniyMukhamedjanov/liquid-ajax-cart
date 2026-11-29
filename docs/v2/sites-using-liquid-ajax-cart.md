@@ -40,8 +40,6 @@ some themes use the same attribute name for their own code.
 
 ## Sites
 
-The sites from the [homepage](/) showcases come first, followed by the rest roughly sorted by popularity.
-
 <ol class="sites-list">
 {%- for s in sites %}
   <li><a href="{{ s.url }}" target="_blank" rel="nofollow noopener">{{ s.name }}</a></li>
