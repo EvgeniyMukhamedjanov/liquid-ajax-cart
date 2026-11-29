@@ -180,189 +180,128 @@ links:
       brand: true
       url: https://github.com/EvgeniyMukhamedjanov/liquid-ajax-cart
   portfolio:
+    - title: Feeria
+      url: https://feeria.club/
+      image: feeria.jpg
+      meta: Made by <a href="https://anewmark.com/" target="_blank">A New Mark</a> & <a href="https://addedlovely.com/" target="_blank">Addedlovely</a>
     - title: HOMAGE
       url: https://www.homage.com/
       image: homage.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Woodwrights
-      url: https://woodwrights.co.nz/
-      image: woodwrights.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Flattered
-      url: https://flattered.com/
-      image: flattered.jpg
-      selector: .geo-redirect-popup__close
-      meta: Made by <a href="https://bambooagile.eu/" target="_blank">Bamboo Agile</a>
+    - title: Shiffon
+      url: https://www.shiffonco.com/
+      image: shiffon.jpg
+      selector: .klaviyo-close-form
+      meta: Made by <a href="https://madebyarticle.com/" target="_blank">Article</a>
     - title: Cherokee Uniforms
       url: https://cherokeeuniforms.com/
       image: cherokeeuniforms.jpg
       selector: pierce/button.allow.primary
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Muse Boutique
-      url: https://www.museboutique.co.nz/
-      image: museboutique.jpg
-      selector: .klaviyo-close-form
+    - title: Woodwrights
+      url: https://woodwrights.co.nz/
+      image: woodwrights.jpg
       meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
     - title: Sage + Sound
       url: https://www.sage-sound.com/
       image: sagesound.jpg
-      selector: pierce/button.allow.primary
+      selector: pierce/button.allow.primary,.klaviyo-close-form
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Lucas Bauer Jewellery
-      url: https://lucasbauerjewellery.com/
-      image: lucasbauerjewellery.jpg
-      meta: Made by <a href="https://wwwstuudio.ee/" target="_blank">WWW</a>
-    - title: AriZona Beverages
-      url: https://www.drinkarizona.com/
-      image: arizona.jpg
-      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-      selector: .ngr-embed-block
-    - title: Beau Domaine
-      url: https://www.beau-domaine.com/
-      image: beau.jpg
-      meta: Made by <a href="https://elkad.fr/" target="_blank">Elkad</a>
-    - title: Acme Cups
-      url: https://acmecups.nz/
-      image: acmecups.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Flattered
+      url: https://flattered.com/
+      image: flattered.jpg
+      selector: .geo-redirect-popup__close
+      meta: Made by <a href="https://bambooagile.eu/" target="_blank">Bamboo Agile</a>
     - title: KHAITE
       url: https://khaite.com/
       image: khaite.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
       selector: .onetrust-close-btn-handler
-    - title: alt.
-      url: https://getalt.co.nz/
-      image: getalt.jpg
+    - title: Muse Boutique
+      url: https://www.museboutique.co.nz/
+      image: museboutique.jpg
+      selector: .klaviyo-close-form
       meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
     - title: edikted
       url: https://edikted.com/
       image: edikted.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-      selector: #onetrust-accept-btn-handler
-    - title: Acorn Furniture
-      url: https://acornfurniture.co.nz/
-      image: acornfurniture.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+      selector: .osano-cm-dialog__close,.klaviyo-close-form
+    - title: Lucas Bauer Jewellery
+      url: https://lucasbauerjewellery.com/
+      image: lucasbauerjewellery.jpg
+      meta: Made by <a href="https://wwwstuudio.ee/" target="_blank">WWW</a>
     - title: Quip
       url: https://www.getquip.com/
       image: quip.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
       selector: .sidebar-iframe-close,#onetrust-accept-btn-handler
-    - title: Deadly Ponies
-      url: https://deadlyponies.com/
-      image: deadlyponies.jpg
+    - title: Acorn Furniture
+      url: https://acornfurniture.co.nz/
+      image: acornfurniture.jpg
       meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    # - title: Naked Cashmere
-    #   url: https://www.nakedcashmere.com/
-    #   image: nakedcashmere.jpg
-    #   meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: BLUNT
-      url: https://bluntumbrellas.com/
-      image: bluntumbrellas.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Alastin Skincare
-      url: https://alastin.com/
-      selector: ".ltkpopup-close,.banner-close-button,#onetrust-accept-btn-handler"
-      image: alastin.jpg
-      meta: Integrated by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: RUBY
-      url: https://rubynz.com/
-      image: rubynz.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Naked Cashmere
+      url: https://www.nakedcashmere.com/
+      image: nakedcashmere.jpg
+      selector: .cc-allow,.klaviyo-close-form
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
     - title: Jono Pandolfi
       url: https://www.jonopandolfi.com/
       image: jonopandolfi.jpg
       meta: Made by <a href="https://bean.la/" target="_blank">Bean</a>
       selector: .klaviyo-close-form
+    - title: Alastin Skincare
+      url: https://alastin.com/
+      selector: ".ltkpopup-close,.banner-close-button,#onetrust-accept-btn-handler"
+      image: alastin.jpg
+      meta: Integrated by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
     - title: NIGHTWORKS
       url: https://www.nightworksstudio.com/
       image: nightworksstudio.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Middlehurst station
-      url: https://middlehurst.co.nz/
-      image: middlehurst.jpg
-      meta: Made by <a href="https://github.com/subject-matter" target="_blank">Subject Matter</a>
-    - title: Good Counsel
-      url: https://goodcounsel.com/
-      image: goodcounsel.jpg
-      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Lyttelton Lights
-      url: https://lytteltonlights.com/
-      selector: .klaviyo-close-form,.lyttelton-cookie .close_btn
-      image: lytteltonlights.jpg
-      meta: Integrated by <a href="https://github.com/subject-matter" target="_blank">Subject Matter</a>
-    - title: Two islands
-      url: https://twoislandsco.com/
-      image: twoislands.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Sadi studios
-      url: https://sadi.love/
-      selector: .upper-part-right
-      image: sadi.jpg
-      meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
-    - title: Mahsa
-      url: https://www.mahsa.co.nz/
-      selector: .newsletter-popup__close
-      image: mahsa.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Nestera
-      url: https://nestera.co.uk/
-      image: nestera.jpg
-      meta: Made by <a href="https://www.goodkarma.agency/" target="_blank">GoodKarma</a>
-    - title: Aleph Beauty
-      url: https://alephbeauty.com/
-      selector: '.klaviyo-close-form'
-      image: alephbeauty.jpg
       meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
     - title: Brandon Blackwood
       url: https://brandonblackwood.com/
       selector: '.cc-btn.cc-allow.isense-cc-submit-consent,#closeIconContainer'
       image: brandonblackwood.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Pulse
-      url: https://lovemypulse.com/
-      selector: '.klaviyo-close-form'
-      image: lovemypulse.jpg
-      meta: Made by <a href="http://seanmythen.net/" target="_blank">Seán Mythen</a>
-    # - title: Talia di Napoli
-    #  url: https://www.taliadinapoli.com/
-    #  selector: .ot-cookie
-    #  image: talia.jpg
-    #  meta: Integrated by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Natz
-      url: https://www.drinknatz.com/
-      selector: .age-verification__yes-button
-      image: drinknatz.jpg
-      meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
-    - title: Starforge Systems
-      url: https://starforgesystems.com/
-      selector: .cc-compliance .cc-allow
-      image: starforge.jpg
-      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    # - title: Becuming
-    #  url: https://becuming.com/
-    #  selector: .klaviyo-close-form
-    #  image: becuming.jpg
-    #  meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Middlehurst station
+      url: https://middlehurst.co.nz/
+      image: middlehurst.jpg
+      meta: Made by <a href="https://github.com/subject-matter" target="_blank">Subject Matter</a>
     - title: Novus Shoes
       url: https://novushoes.com/
       selector: .klaviyo-close-form
       image: novus.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Mahsa
+      url: https://www.mahsa.co.nz/
+      selector: .newsletter-popup__close
+      image: mahsa.jpg
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
     - title: Bks Shoes
       url: https://bksshoes.com/
       selector: .hulk_cookie_bar .bar_btn,.klaviyo-close-form
       image: bks.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
-    - title: Christopher Esber
-      url: https://christopheresber.com.au/
-      image: ce.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-      selector: .klaviyo-close-form
+    - title: Natz
+      url: https://www.drinknatz.com/
+      selector: .age-verification__yes-button
+      image: drinknatz.jpg
+      meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
     - title: La Favorita Shoes
       url: https://lafavorita.com/
       selector: .hulk_cookie_bar .bar_btn
       image: lafavorita.jpg
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Aleph Beauty
+      url: https://alephbeauty.com/
+      selector: '.klaviyo-close-form'
+      image: alephbeauty.jpg
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Sea to Summit
+      url: https://seatosummit.com/
+      selector: .popup-modal__toggle
+      image: seatosummit.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
     - title: Emma Lewisham
       url: https://emmalewisham.com/
@@ -374,11 +313,90 @@ links:
       selector: '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll'
       image: eigenhain.jpg
       meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
-    - title: Sea to Summit
-      url: https://seatosummit.com/
-      selector: .popup-modal__toggle
-      image: seatosummit.jpg
-      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Flooring Xtra
+      url: https://www.flooringxtra.co.nz/
+      image: flooringxtra.jpg
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: AriZona Beverages
+    #   url: https://www.drinkarizona.com/
+    #   image: arizona.jpg
+    #   meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    #   selector: .klaviyo-close-form
+    # - title: alt.
+    #   url: https://getalt.co.nz/
+    #   image: getalt.jpg
+    #   selector: .age-verification__checkbox-wrapper,.age-verification__button
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Talia di Napoli
+    #  url: https://www.taliadinapoli.com/
+    #  selector: .ot-cookie
+    #  image: talia.jpg
+    #  meta: Integrated by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    # - title: Becuming
+    #  url: https://becuming.com/
+    #  selector: .klaviyo-close-form
+    #  image: becuming.jpg
+    #  meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Acme Cups
+    #   url: https://acmecups.nz/
+    #   image: acmecups.jpg
+    #   selector: .contact-modal__close
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Two islands
+    #   url: https://twoislandsco.com/
+    #   image: twoislands.jpg
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Christopher Esber
+    #   url: https://christopheresber.com.au/
+    #   image: ce.jpg
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    #   selector: '#btn-agree,.klaviyo-close-form'
+    # - title: RUBY
+    #   url: https://rubynz.com/
+    #   image: rubynz.jpg
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Deadly Ponies
+    #   url: https://deadlyponies.com/
+    #   image: deadlyponies.jpg
+    #   selector: .klaviyo-close-form
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Beau Domaine
+    #   url: https://www.beau-domaine.com/
+    #   image: beau.jpg
+    #   meta: Made by <a href="https://elkad.fr/" target="_blank">Elkad</a>
+    # - title: Lyttelton Lights
+    #   url: https://lytteltonlights.com/
+    #   selector: .klaviyo-close-form,.lyttelton-cookie .close_btn
+    #   image: lytteltonlights.jpg
+    #   meta: Integrated by <a href="https://github.com/subject-matter" target="_blank">Subject Matter</a>
+    # - title: Nestera
+    #   url: https://nestera.co.uk/
+    #   image: nestera.jpg
+    #   selector: '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll'
+    #   meta: Made by <a href="https://www.goodkarma.agency/" target="_blank">GoodKarma</a>
+    # - title: Starforge Systems
+    #   url: https://starforgesystems.com/
+    #   selector: .cc-compliance .cc-allow
+    #   image: starforge.jpg
+    #   meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    # - title: Good Counsel
+    #   url: https://goodcounsel.com/
+    #   image: goodcounsel.jpg
+    #   meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    # - title: BLUNT
+    #   url: https://bluntumbrellas.com/
+    #   image: bluntumbrellas.jpg
+    #   meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    # - title: Pulse
+    #   url: https://lovemypulse.com/
+    #   selector: '.klaviyo-close-form'
+    #   image: lovemypulse.jpg
+    #   meta: Made by <a href="http://seanmythen.net/" target="_blank">Seán Mythen</a>
+    # - title: Sadi studios
+    #   url: https://sadi.love/
+    #   selector: .upper-part-right
+    #   image: sadi.jpg
+    #   meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
 
   footer:
     - title: GitHub
