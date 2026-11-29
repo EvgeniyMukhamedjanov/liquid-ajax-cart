@@ -45,6 +45,13 @@ links_v2:
             - title: Differences from v1.x.x
               file: differences-from-v1
 
+    - title: Showcases
+      subsections:
+        - eyebrow: Showcases
+          links:
+            - title: Sites using Liquid Ajax Cart
+              file: sites-using-liquid-ajax-cart
+
     - title: Reference
       subsections:
         - title: Core concepts
