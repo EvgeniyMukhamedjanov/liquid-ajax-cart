@@ -184,15 +184,32 @@ links:
       url: https://feeria.club/
       image: feeria.jpg
       meta: Made by <a href="https://anewmark.com/" target="_blank">A New Mark</a> & <a href="https://addedlovely.com/" target="_blank">Addedlovely</a>
-    - title: HOMAGE
-      url: https://www.homage.com/
-      image: homage.jpg
+    - title: Brio Water
+      url: https://briowater.com/
+      image: briowater.jpg
       meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
     - title: Shiffon
       url: https://www.shiffonco.com/
       image: shiffon.jpg
       selector: .klaviyo-close-form
       meta: Made by <a href="https://madebyarticle.com/" target="_blank">Article</a>
+    - title: HOMAGE
+      url: https://www.homage.com/
+      image: homage.jpg
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Flooring Xtra
+      url: https://www.flooringxtra.co.nz/
+      image: flooringxtra.jpg
+      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
+    - title: Brio Water Technology
+      url: https://briowt.com/
+      image: briowt.jpg
+      meta: Made by <a href="https://avexdesigns.com/" target="_blank">Avex Designs</a>
+    - title: Eigenhain
+      url: https://eigenhain.com/
+      selector: '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll'
+      image: eigenhain.jpg
+      meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
     - title: Cherokee Uniforms
       url: https://cherokeeuniforms.com/
       image: cherokeeuniforms.jpg
@@ -307,15 +324,6 @@ links:
       url: https://emmalewisham.com/
       selector: .newsletter-popup__close
       image: emmalewisham.jpg
-      meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
-    - title: Eigenhain
-      url: https://eigenhain.com/
-      selector: '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll'
-      image: eigenhain.jpg
-      meta: Made by <a href="https://haroldao.com/" target="_blank">Harold AO</a>
-    - title: Flooring Xtra
-      url: https://www.flooringxtra.co.nz/
-      image: flooringxtra.jpg
       meta: Made by <a href="https://www.almond.studio/" target="_blank">Studio Almond</a>
     # - title: AriZona Beverages
     #   url: https://www.drinkarizona.com/
