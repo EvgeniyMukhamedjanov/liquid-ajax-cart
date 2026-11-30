@@ -19,8 +19,16 @@ async function captureScreenshots() {
       height: 771,
     });
 
-    for (const {image, url, selector, autoscreenshot} of parsedData.links.portfolio) {
-      // if (autoscreenshot !== 'yes') continue;
+    // Optional filter: `npm run screenshot -- bullet.jpg "Brio Water"` (matches image or title, case-insensitive)
+    const filters = process.argv.slice(2).map(f => f.toLowerCase());
+    const sites = parsedData.links.portfolio.filter(({image, title}) =>
+      !filters.length || filters.includes(image.toLowerCase()) || filters.includes(title.toLowerCase())
+    );
+    if (!sites.length) console.log(`❌ No portfolio entries match: ${filters.join(', ')}`);
+
+    for (const {image, url: siteUrl, screenshot_url, selector} of sites) {
+      // screenshot_url lets the card link somewhere other than the page being captured
+      const url = screenshot_url || siteUrl;
       await page.goto(url, {
         timeout: 0
       });
@@ -37,6 +45,9 @@ async function captureScreenshots() {
         }
         await new Promise(r => setTimeout(r, 1000)); //waiting for the popup to close completely
       }
+      // Sites with `scrollbar-gutter: stable` (e.g. Bullet) otherwise leave an empty strip on the right
+      await page.addStyleTag({content: 'html, body { scrollbar-gutter: auto !important; scrollbar-width: none !important; }'});
+      await new Promise(r => setTimeout(r, 500)); //waiting for the layout to update
       await page.screenshot({path: `docs/assets/screens/${image}`});
       console.log(`✅ Screenshot captured ${url} - ${image}`);
 
